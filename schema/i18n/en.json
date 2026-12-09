@@ -1,0 +1,7 @@
+{
+  "plugin.pointdns-dns.name": "PointDNS/PointHQ",
+  "plugin.pointdns-dns.description": "ACME DNS-01 via PointDNS/PointHQ.",
+  "plugin.pointdns-dns.access.username": "Username",
+  "plugin.pointdns-dns.access.password": "Password",
+  "plugin.pointdns-dns.config.httpTimeout": "API request timeout in seconds"
+}

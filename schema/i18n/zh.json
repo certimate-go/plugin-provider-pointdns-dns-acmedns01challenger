@@ -1,0 +1,7 @@
+{
+  "plugin.pointdns-dns.name": "PointDNS/PointHQ",
+  "plugin.pointdns-dns.description": "通过 PointDNS/PointHQ 完成 ACME DNS-01 验证。",
+  "plugin.pointdns-dns.access.username": "用户名",
+  "plugin.pointdns-dns.access.password": "密码",
+  "plugin.pointdns-dns.config.httpTimeout": "HTTP 超时"
+}

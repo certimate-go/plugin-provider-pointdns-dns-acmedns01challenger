@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "pointdns-dns",
+  "category": "access",
+  "schema": {
+    "columns": [
+      {
+        "name": "username",
+        "valueType": "text",
+        "labelKey": "plugin.pointdns-dns.access.username",
+        "required": true
+      },
+      {
+        "name": "password",
+        "valueType": "secret",
+        "labelKey": "plugin.pointdns-dns.access.password",
+        "secret": true,
+        "required": true
+      }
+    ]
+  }
+}

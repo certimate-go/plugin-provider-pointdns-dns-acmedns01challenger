@@ -1,0 +1,14 @@
+{
+  "version": "0.1.0",
+  "provider_type": "pointdns-dns",
+  "access_provider_type": "pointdns-dns",
+  "capability": "dns",
+  "protocol_version": 4,
+  "binary": "pointdns-dns.exe",
+  "icon": "icon.png",
+  "usages": [
+    "dns"
+  ],
+  "display_name_key": "plugin.pointdns-dns.name",
+  "description": "ACME DNS-01 via PointDNS/PointHQ."
+}
